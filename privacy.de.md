@@ -16,7 +16,7 @@ Stand: 13. Dezember 2026
 Sebastian Rettig  
 Eckenreuth 13  
 91282 Betzenstein, Deutschland  
-E-Mail: [serettig@posteo.de](mailto:serettig@posteo.de)
+E-Mail: [rettig-software@posteo.de](mailto:rettig-software@posteo.de)
 
 ## 1. Welche Daten die App speichert
 
